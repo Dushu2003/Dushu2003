@@ -1,83 +1,20 @@
 <h1 align="center">Hi 👋, I'm Dushant Kumar</h1>
-<h3 align="center">🚀 Backend Developer | Node.js | Express | MongoDB</h3>
+<h3 align="center">A passionate frontend developer from India</h3>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&lines=Backend+Developer;Node.js+%7C+Express+%7C+MongoDB;Building+Scalable+APIs;Learning+Everyday+🚀" />
+- 🔭 I’m currently working on **Tailor**
+
+- 🌱 I’m currently learning **Nest Js**
+
+- 🤝 I’m looking for help with **React Native**
+
+- 💬 Ask me about **React Native**
+
+- 📫 How to reach me **kdushant8899@gmail.com**
+
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://www.topcoder.com/members/147001" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/topcoder.svg" alt="147001" height="30" width="40" /></a>
 </p>
 
----
-
-## 🧑‍💻 About Me
-- 🔭 Currently working on **Backend Projects (APIs & Authentication)**
-- 🌱 Learning **Advanced Node.js & System Design**
-- 👯 Looking to collaborate on **Real-world Backend Projects**
-- 💬 Ask me about **Node.js, Express, MongoDB, REST APIs**
-- ⚡ Fun fact: I love building **real-world scalable systems**
-
----
-
-## 🚀 Skills
-
-### 💻 Programming Languages
-- C
-- C++
-- JavaScript
-
-### ⚙️ Backend Development
-- Node.js
-- Express.js
-- REST API Development
-- JWT Authentication
-- MVC Architecture
-
-### 🗄️ Database
-- MongoDB
-- Mongoose
-
-### 🌐 Web Technologies
-- HTML
-- CSS
-
-### 🛠️ Tools & Platforms
-- Git & GitHub
-- Postman
-- VS Code
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Dushu2003&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Dushu2003&theme=tokyonight" />
-</p>
-
----
-
-## 📈 Most Used Languages
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dushu2003&layout=compact&theme=tokyonight" />
-</p>
-
----
-
-## 🌐 Connect With Me
-
-<p align="center">
-  <a href="https://github.com/Dushu2003"><img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github" /></a>
-</p>
-
----
-
-## 🔥 Current Focus
-- Building **Authentication System (OTP + JWT)**
-- Creating **Portfolio-level Backend Projects**
-- Preparing for **Developer Jobs**
-
----
-
-⭐️ From [Dushant Kumar](https://github.com/Dushu2003)
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
